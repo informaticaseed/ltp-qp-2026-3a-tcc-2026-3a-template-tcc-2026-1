@@ -1,4 +1,4 @@
-# Backlog do MVP — [Nome do Grupo]
+# Backlog do MVP — [Elaboração de Treinos]
 
 > Este arquivo é o resumo fixo do projeto.
 > O backlog semanal vivo fica nas **Issues** do repositório.
@@ -16,7 +16,7 @@
 
 | # | Funcionalidade | Prioridade | Status |
 |---|---------------|-----------|--------|
-| 1 | (escreva aqui) | Alta | ⏳ A fazer |
+| 1 | Alterar o site do Lovable para o Supabase | Alta | ⏳ A fazer |
 | 2 | (escreva aqui) | Alta | ⏳ A fazer |
 | 3 | (escreva aqui) | Alta | ⏳ A fazer |
 | 4 | (escreva aqui) | Média | ⏳ A fazer |
