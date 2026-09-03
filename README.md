@@ -1,24 +1,26 @@
-# TCC 2026 — [Nome do Grupo]
+# TCC 2026 — [Treino.pro]
 **LTP3 + QP3 · CEMIC 2026 · Prof. Rafael Martins Alves**
-
+ 
 ---
 
 ## 👥 Integrantes
 
 | Nome completo | GitHub | Turma |
 |--------------|--------|-------|
-| (nome 1) | @username | 3A |
-| (nome 2) | @username | 3A |
-| (nome 3) | @username | 3A |
+| Cauã Wesley | cauaribeiro1010 | 3A |
+| Arthur Henrique | Arthur-font | 3A |
+| Roberto Dias | robertodiasahlert-a11y | 3A |
+| Thalles Silva | Thalles-08 | 3A |
+| Kauã Gabriel | kauagabriel3A | 3A |
 
-**Tema:** (escreva aqui em 1 frase)
-**Tecnologia:** Python + Flask + SQLite
+**Tema:** (elaboração de treinos)
+**Tecnologia:** Javascript + Flask + SQLite
 
 ---
 
 ## 🎯 O que o sistema faz
 
-(Descreva em 2-3 frases o problema que o sistema resolve e para quem)
+(O sistema elabora treinos para os usuários de acordo com as informações passadas)
 
 ---
 
@@ -60,3 +62,4 @@ python src/app.py
 # Rodar os testes
 pytest tests/ -v
 ```
+Implementar banco de dados 
