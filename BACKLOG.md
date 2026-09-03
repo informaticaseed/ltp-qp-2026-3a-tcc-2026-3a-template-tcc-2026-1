@@ -1,27 +1,27 @@
-# Backlog do MVP — [Nome do Grupo]
+# Backlog do MVP — [grupo 06-segurança feminina]
 
 > Este arquivo é o resumo fixo do projeto.
-> O backlog semanal vivo fica nas **Issues** do repositório.
+> O backlog semanal vivo fica nas **Issues** do repositório
 > Acesse: github.com/informaticaseed/[repo]/issues
 
 ---
 
 ## 🎯 Objetivo do MVP
 
-(Descreva em 2-3 frases o que o MVP precisa entregar)
+O VivaSafe é uma plataforma voltada para a segurança feminina. O MVP tem como objetivo permitir o cadastro de usuárias, o envio rápido de alertas de emergência e o compartilhamento de informações importantes em situações de risco, oferecendo uma solução acessível e prática para aumentar a proteção das mulheres.
 
 ---
 
-## ✅ Funcionalidades do MVP
+## ✅ Funcionalidades do MVP 
 
 | # | Funcionalidade | Prioridade | Status |
 |---|---------------|-----------|--------|
-| 1 | (escreva aqui) | Alta | ⏳ A fazer |
-| 2 | (escreva aqui) | Alta | ⏳ A fazer |
-| 3 | (escreva aqui) | Alta | ⏳ A fazer |
-| 4 | (escreva aqui) | Média | ⏳ A fazer |
-| 5 | (escreva aqui) | Média | ⏳ A fazer |
-| 6 | (escreva aqui) | Baixa | ⏳ A fazer |
+| 1 | (Cadastro e login de usuárias) | Alta | ✅ Feito |
+| 2 | (Botão de emergência para envio de alerta) | Alta | ✅ Feito |
+| 3 | (Compartilhamento de localização em situação de risco) | Alta | ⏳ A fazer |
+| 4 | (Página "Conheça o Projeto" com informações sobre o VivaSafe) | Média |✅ Feito |
+| 5 | (Integração com banco de dados para armazenar informações das usuárias) | Média | ✅ Feito |
+| 6 | (Protótipo do chaveiro inteligente integrado ao sistema) | Baixa | ⏳ Fazendo |
 
 > Atualize o Status conforme avança: ⏳ A fazer → 🔄 Fazendo → ✅ Feito
 
@@ -29,8 +29,10 @@
 
 ## 🚫 Fora do escopo (não entra no MVP)
 
-- (o que vocês decidiram não fazer)
-- (o que ficou para depois)
+-Aplicativo móvel completo para Android e iOS.
+-Integração com órgãos públicos e forças de segurança.
+-avançado de inteligência artificial para análise de risco.
+-Comercialização e produção em larga escala do chaveiro inteligente
 
 ---
 
